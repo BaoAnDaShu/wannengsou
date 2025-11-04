@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>插件测试页面</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    .test-section {
+      margin-bottom: 30px;
+      padding: 20px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+    }
+    .test-section h2 {
+      margin-top: 0;
+    }
+    .test-btn {
+      background-color: #4CAF50;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    .test-btn:hover {
+      background-color: #45a049;
+    }
+    .instructions {
+      background-color: #f8f9fa;
+      padding: 15px;
+      border-left: 4px solid #007bff;
+      margin: 20px 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>多搜索引擎助手插件测试</h1>
+  
+  <div class="instructions">
+    <h3>测试说明</h3>
+    <p>1. 确保插件已正确安装并启用</p>
+    <p>2. 点击下面的测试按钮，将在新标签页中打开百度搜索页面</p>
+    <p>3. 观察页面是否从左到右分成3个屏幕，分别显示百度、Google、Bing等的搜索结果</p>
+    <p>4. 点击插件图标，检查配置界面是否正常工作</p>
+  </div>
+  
+  <div class="test-section">
+    <h2>基本功能测试</h2>
+    <p>点击下面的按钮在百度中搜索"人工智能"，测试插件是否能以多屏方式显示其他搜索引擎的结果。</p>
+    <button class="test-btn" onclick="testBasicFunction()">测试基本功能</button>
+  </div>
+  
+  <div class="test-section">
+    <h2>自定义搜索引擎测试</h2>
+    <p>请通过插件的弹窗界面添加自定义搜索引擎，然后进行搜索测试。</p>
+    <ol>
+      <li>点击浏览器工具栏中的插件图标</li>
+      <li>在自定义搜索引擎区域添加一个新的搜索引擎</li>
+      <li>在百度中进行搜索，查看自定义搜索引擎的结果是否以多屏方式显示</li>
+    </ol>
+  </div>
+  
+  <div class="test-section">
+    <h2>配置选项测试</h2>
+    <p>测试插件的各种配置选项是否正常工作。</p>
+    <ul>
+      <li>启用/禁用多引擎搜索功能</li>
+      <li>分别启用/禁用Google、Bing、DuckDuckGo</li>
+      <li>检查设置是否被正确保存</li>
+    </ul>
+  </div>
+  
+  <script>
+    function testBasicFunction() {
+      // 在新标签页中打开百度搜索页面
+      window.open('https://www.baidu.com/s?wd=人工智能', '_blank');
+    }
+  </script>
+</body>
+</html>

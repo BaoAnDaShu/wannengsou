@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      width: 300px;
+      padding: 15px;
+      font-family: Arial, sans-serif;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      margin-bottom: 15px;
+    }
+    .header img {
+      width: 32px;
+      height: 32px;
+      margin-right: 10px;
+    }
+    .header h1 {
+      font-size: 16px;
+      margin: 0;
+    }
+    .settings {
+      margin-bottom: 15px;
+    }
+    .setting-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .setting-item label {
+      font-size: 14px;
+    }
+    .setting-item input[type="checkbox"] {
+      width: 16px;
+      height: 16px;
+    }
+    .custom-engines {
+      margin-top: 15px;
+    }
+    .engine-item {
+      display: flex;
+      align-items: center;
+      margin-bottom: 5px;
+    }
+    .engine-item input {
+      flex: 1;
+      margin-right: 5px;
+    }
+    .engine-item button {
+      background: #f0f0f0;
+      border: 1px solid #ccc;
+      padding: 2px 5px;
+      cursor: pointer;
+    }
+    .add-engine {
+      width: 100%;
+      margin-top: 10px;
+      background: #4CAF50;
+      color: white;
+      border: none;
+      padding: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <img src="icons/icon48.png" alt="Logo">
+    <h1>多搜索引擎助手</h1>
+  </div>
+  
+  <div class="settings">
+    <div class="setting-item">
+      <label>启用多引擎搜索</label>
+      <input type="checkbox" id="enableMultiSearch">
+    </div>
+    
+    <div class="setting-item">
+      <label>显示Google结果</label>
+      <input type="checkbox" id="showGoogle">
+    </div>
+    
+    <div class="setting-item">
+      <label>显示Bing结果</label>
+      <input type="checkbox" id="showBing">
+    </div>
+    
+    <div class="setting-item">
+      <label>显示DuckDuckGo结果</label>
+      <input type="checkbox" id="showDuckDuckGo">
+    </div>
+  </div>
+  
+  <div class="custom-engines">
+    <h3>自定义搜索引擎</h3>
+    <div id="customEnginesList"></div>
+    <button class="add-engine" id="addEngineBtn">添加自定义引擎</button>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
